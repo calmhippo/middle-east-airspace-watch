@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:55:01Z",
+ "generated": "2026-12-07T22:53:58Z",
  "source": "adsb.lol globe_history (ODbL 1.0)",
  "demo": false,
  "grid": {
@@ -1609,6 +1609,17 @@
    "corr": [
     296,
     209,
+    4
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "legs": 7309,
+   "aircraft": 3470,
+   "shards": 4,
+   "corr": [
+    304,
+    230,
     4
    ]
   }
